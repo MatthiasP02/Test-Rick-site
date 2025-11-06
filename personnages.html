@@ -1,0 +1,200 @@
+<!--
+  Projet : Fanpage Rick & Morty - Portfolio Matthias Piet
+  Auteur : Matthias Piet
+  Date : Novembre 2025
+  Fichier : personnages.html
+  Description : Page présentant les personnages principaux de la série Rick & Morty
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les personnages principaux de Rick & Morty - Rick Sanchez, Morty Smith et la famille Smith">
+    <meta name="keywords" content="Rick Sanchez, Morty Smith, Beth, Jerry, Summer, personnages Rick et Morty">
+    <meta name="author" content="Matthias Piet">
+    <title>Rick & Morty - Personnages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- En-tête du site -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">Personnages</h1>
+
+            <!-- Sélecteur de langue -->
+            <div class="language-switcher">
+                <a href="cv-fr.html" class="lang-btn active" title="Français">
+                    <span class="flag">🇫🇷</span>
+                </a>
+                <a href="cv-en.html" class="lang-btn" title="English">
+                    <span class="flag">🇬🇧</span>
+                </a>
+            </div>
+
+            <!-- Bouton menu mobile -->
+            <button id="nav-toggle" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu de navigation">
+                ☰
+            </button>
+
+            <!-- Navigation -->
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="cv-fr.html">CV</a></li>
+                    <li><a href="personnages.html" class="active">Personnages</a></li>
+                    <li><a href="episodes.html">Épisodes</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <article class="card">
+            <!-- Rick Sanchez -->
+            <section class="section character-section">
+                <div class="character-header">
+                    <h2>Rick Sanchez</h2>
+                    <span class="character-badge">Protagoniste</span>
+                </div>
+                <div class="character-content">
+                    <div class="character-image">
+                        <img src="images/Rick-Sanchez.jpg" 
+                             alt="Rick Sanchez" 
+                             loading="lazy">
+                    </div>
+                    <div class="character-description">
+                        <p>
+                            <strong>Rick Sanchez</strong> est un scientifique brillant, alcoolique et cynique. 
+                            Il incarne le génie destructeur et la liberté absolue, voyageant entre les dimensions 
+                            à bord de son vaisseau spatial.
+                        </p>
+                        <p>
+                            Malgré son apparence négligée et son comportement souvent égoïste, Rick possède 
+                            une intelligence supérieure qui lui permet de créer des technologies impossibles 
+                            et de manipuler la réalité elle-même.
+                        </p>
+                        <ul class="character-traits">
+                            <li><strong>Âge :</strong> 70 ans (approximativement)</li>
+                            <li><strong>Profession :</strong> Scientifique fou</li>
+                            <li><strong>Traits :</strong> Cynique, alcoolique, génie, nihiliste</li>
+                            <li><strong>Citation :</strong> "Shum Shum Shlippedy Ouahh !"</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Morty Smith -->
+            <section class="section character-section">
+                <div class="character-header">
+                    <h2>Morty Smith</h2>
+                    <span class="character-badge">Protagoniste</span>
+                </div>
+                <div class="character-content">
+                    <div class="character-image">
+                        <img src="images/Morty.jpg" 
+                             alt="Morty Smith"
+                             loading="lazy">
+                    </div>
+                    <div class="character-description">
+                        <p>
+                            <strong>Morty Smith</strong> est le petit-fils de Rick, un adolescent de 14 ans 
+                            timide et souvent effrayé. Malgré sa nature anxieuse, Morty possède une grande 
+                            loyauté et un bon cœur.
+                        </p>
+                        <p>
+                            Au fil des aventures, Morty apprend à survivre dans le chaos intergalactique 
+                            et développe progressivement plus de confiance en lui, même s'il reste le faire-valoir 
+                            moral de Rick.
+                        </p>
+                        <ul class="character-traits">
+                            <li><strong>Âge :</strong> 14 ans</li>
+                            <li><strong>Profession :</strong> Élève de lycée</li>
+                            <li><strong>Traits :</strong> Timide, loyal, courageux, anxieux</li>
+                            <li><strong>Citation :</strong> "Aw geez, Rick..."</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- La famille Smith -->
+            <section class="section">
+                <h2>La Famille Smith</h2>
+                <div class="family-grid">
+                    <!-- Beth -->
+                    <div class="family-member">
+                        <div class="family-image">
+                            <img src="images/Beth_Smith.png" 
+                                 alt="Beth Smith" 
+                                 loading="lazy">
+                        </div>
+                        <h3>Beth Smith</h3>
+                        <p>
+                            <strong>Fille de Rick</strong>, Beth est chirurgienne équine frustrée. 
+                            Elle oscille entre admiration et ressentiment envers son père, 
+                            cherchant constamment son approbation.
+                        </p>
+                        <p class="family-trait"><strong>Rôle :</strong> Mère de Morty et Summer</p>
+                    </div>
+
+                    <!-- Jerry -->
+                    <div class="family-member">
+                        <div class="family-image">
+                            <img src="images/Jerry_Smith.png" 
+                                 alt="Jerry Smith" 
+                                 loading="lazy">
+                        </div>
+                        <h3>Jerry Smith</h3>
+                        <p>
+                            <strong>Père de Morty</strong>, Jerry est maladroit et souvent ridicule. 
+                            Employé dans la publicité, il représente la médiocrité que Rick méprise. 
+                            Malgré tout, il aime profondément sa famille.
+                        </p>
+                        <p class="family-trait"><strong>Rôle :</strong> Père de famille</p>
+                    </div>
+
+                    <!-- Summer -->
+                    <div class="family-member">
+                        <div class="family-image">
+                            <img src="images/Summer-smith.jpg" 
+                                 alt="Summer Smith" 
+                                 loading="lazy">
+                        </div>
+                        <h3>Summer Smith</h3>
+                        <p>
+                            <strong>Sœur de Morty</strong>, Summer est une adolescente de 17 ans 
+                            curieuse et plus forte qu'elle ne le paraît. Elle rejoint parfois les aventures 
+                            de Rick et Morty.
+                        </p>
+                        <p class="family-trait"><strong>Rôle :</strong> Grande sœur</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Citation emblématique -->
+            <blockquote>
+                <p><strong>"Personne ne choisit sa famille, personne ne choisit d'où il vient, mais on meurt tous un jour... viens regarder la télé"</strong></p>
+                <cite>- Morty Smith</cite>
+            </blockquote>
+        </article>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 - Fanpage non officielle créée par <strong>Matthias Piet</strong></p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

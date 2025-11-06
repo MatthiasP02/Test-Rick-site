@@ -1,0 +1,245 @@
+<!--
+  Projet : Fanpage Rick & Morty - Portfolio Matthias Piet
+  Auteur : Matthias Piet
+  Date : Novembre 2025
+  Fichier : galerie.html
+  Description : Page galerie avec collection d'images de Rick & Morty en vignettes
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galerie d'images Rick & Morty - Collection de visuels de la série">
+    <meta name="keywords" content="Rick et Morty, galerie, images, photos, visuels">
+    <meta name="author" content="Matthias Piet">
+    <title>Rick & Morty - Galerie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- En-tête du site -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">Galerie</h1>
+
+            <!-- Sélecteur de langue -->
+            <div class="language-switcher">
+                <a href="cv-fr.html" class="lang-btn active" title="Français">
+                    <span class="flag">🇫🇷</span>
+                </a>
+                <a href="cv-en.html" class="lang-btn" title="English">
+                    <span class="flag">🇬🇧</span>
+                </a>
+            </div>
+
+            <!-- Bouton menu mobile -->
+            <button id="nav-toggle" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu de navigation">
+                ☰
+            </button>
+
+            <!-- Navigation -->
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="cv-fr.html">CV</a></li>
+                    <li><a href="personnages.html">Personnages</a></li>
+                    <li><a href="episodes.html">Épisodes</a></li>
+                    <li><a href="galerie.html" class="active">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <article class="card">
+            <!-- Introduction -->
+            <section class="section">
+                <h2>Galerie d'images Rick & Morty</h2>
+                <p>
+                    Découvrez une collection d'images emblématiques de la série. Cliquez sur une image 
+                    pour l'agrandir et profiter de tous les détails.
+                </p>
+            </section>
+
+            <!-- Galerie d'images -->
+            <section class="section">
+                <div class="gallery-grid">
+                    <!-- Image 1 -->
+                    <div class="gallery-item">
+                        <img src="images/rick-morty.jpg" 
+                             alt="Rick et Morty aventure" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Rick et Morty</h3>
+                            <p>Tout simplement</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 2 -->
+                    <div class="gallery-item">
+                        <img src="images/portalgun.png" 
+                             alt="Portal Gun de Rick" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Le Portal Gun</h3>
+                            <p>L'arme emblématique de Rick</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 3 -->
+                    <div class="gallery-item">
+                        <img src="images/Rick-ornichon.jpg" 
+                             alt="Pickle Rick" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Rick-ornichon</h3>
+                            <p>Je suis Rick-ornichon !</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 4 -->
+                    <div class="gallery-item">
+                        <img src="images/Mrlarbin.webp" 
+                             alt="Mr Larbin" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Mr. Larbin</h3>
+                            <p>Salut c'est Mr Larbin, besoin d'un coup de main ?</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 5 -->
+                    <div class="gallery-item">
+                        <img src="images/Citadelle.webp" 
+                             alt="La Citadelle des Rick" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>La Citadelle</h3>
+                            <p>La Citadelle des Rick et Morty</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 6 -->
+                    <div class="gallery-item">
+                        <img src="images/famillle-smith.jpg" 
+                             alt="Famille Smith" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>La famille Smith</h3>
+                            <p>Summer, Beth, Jerry, Morty et Rick</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 7 -->
+                    <div class="gallery-item">
+                        <img src="images/spaceship.png" 
+                             alt="Vaisseau spatial" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Le vaisseau spatial</h3>
+                            <p>Le vaisseau de Rick</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 8 -->
+                    <div class="gallery-item">
+                        <img src="images/Get-Schwifty.webp" 
+                             alt="Get Schwifty" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Get Schwifty</h3>
+                            <p>On va vous faire schwifter</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 9 -->
+                    <div class="gallery-item">
+                        <img src="images/CloneBeth.webp" 
+                             alt="Clone de Beth" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Clone de Beth</h3>
+                            <p>Qui est la vraie ?</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 10 -->
+                    <div class="gallery-item">
+                        <img src="images/Condorman.jpg" 
+                             alt="Bird Person" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Condorman</h3>
+                            <p>L'ami de Rick</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 11 -->
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x300/0a1628/6ee7b7?text=Plumbus" 
+                             alt="Plumbus" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Le Plumbus</h3>
+                            <p>Tout le monde a un Plumbus chez soi</p>
+                        </div>
+                    </div>
+
+                    <!-- Image 12 -->
+                    <div class="gallery-item">
+                        <img src="images/portal.png" 
+                             alt="Le multivers" 
+                             loading="lazy"
+                             class="gallery-image">
+                        <div class="gallery-caption">
+                            <h3>Le multivers</h3>
+                            <p>Infinité de dimensions et réalités</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lightbox (popup pour agrandir les images) -->
+            <div id="lightbox" class="lightbox">
+                <span class="lightbox-close">&times;</span>
+                <img class="lightbox-content" id="lightbox-img" src="" alt="">
+                <div class="lightbox-caption" id="lightbox-caption"></div>
+            </div>
+
+            <!-- Citation -->
+            <blockquote>
+                <p><strong>"Sometimes science is more art than science."</strong></p>
+                <cite>- Rick Sanchez</cite>
+            </blockquote>
+        </article>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 - Fanpage non officielle créée par <strong>Matthias Piet</strong></p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

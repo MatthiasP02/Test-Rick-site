@@ -1,0 +1,119 @@
+<!--
+  Projet : Fanpage Rick & Morty - Portfolio Matthias Piet
+  Auteur : Matthias Piet
+  Date : Novembre 2025
+  Fichier : index.html
+  Description : Page d'accueil du site - présentation générale de la série et navigation
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fanpage Rick & Morty - Découvrez l'univers de la série, les personnages, les épisodes et plus encore.">
+    <meta name="keywords" content="Rick and Morty, série, animation, science-fiction, personnages, épisodes">
+    <meta name="author" content="Matthias Piet">
+    <title>Rick & Morty Universe - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- En-tête du site avec navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <!-- Logo du site -->
+            <h1 class="logo">Rick & Morty <span class="sub">Universe</span></h1>
+
+            <!-- Sélecteur de langue avec drapeaux -->
+            <div class="language-switcher">
+                <a href="cv-fr.html" class="lang-btn active" title="Français">
+                    <span class="flag">🇫🇷</span>
+                </a>
+                <a href="cv-en.html" class="lang-btn" title="English">
+                    <span class="flag">🇬🇧</span>
+                </a>
+            </div>
+
+            <!-- Bouton menu mobile -->
+            <button id="nav-toggle" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu de navigation">
+                ☰
+            </button>
+
+            <!-- Menu de navigation principal -->
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="cv-fr.html">CV</a></li>
+                    <li><a href="personnages.html">Personnages</a></li>
+                    <li><a href="episodes.html">Épisodes</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu principal de la page -->
+    <main class="container">
+        <article class="card">
+            <!-- Image hero avec légende -->
+            <figure class="hero-figure">
+                <img src="images/hero-image.png" 
+                     alt="Rick et Morty explorant le multivers" 
+                     loading="lazy">
+                <figcaption>Image d'illustration Rick & Morty</figcaption>
+            </figure>
+
+            <!-- Section de présentation -->
+            <section class="section">
+                <h2>Bienvenue dans le multivers</h2>
+                <p>
+                    <strong>Rick et Morty</strong> est une série d'animation américaine créée par 
+                    <em>Justin Roiland</em> et <em>Dan Harmon</em>. Entre science-fiction et satire, 
+                    elle suit les aventures chaotiques d'un scientifique génial et de son petit-fils.
+                </p>
+                <ul>
+                    <li><strong>Rick Sanchez</strong> - Scientifique fou, génial et cynique</li>
+                    <li><strong>Morty Smith</strong> - Adolescent maladroit mais courageux</li>
+                    <li><strong>Beth, Jerry et Summer</strong> - Les membres de leur famille dysfonctionnelle</li>
+                </ul>
+            </section>
+
+            <!-- Section navigation du site -->
+            <section class="section">
+                <h2>Découvrez le site</h2>
+                <p>Utilisez la barre de navigation pour explorer les différentes sections :</p>
+                <ul>
+                    <li><a href="cv-fr.html">Mon CV</a> - Découvrez mon parcours professionnel</li>
+                    <li><a href="personnages.html">Les personnages</a> - Présentation des héros de la série</li>
+                    <li><a href="episodes.html">Les meilleurs épisodes</a> - Notre sélection d'épisodes cultes</li>
+                    <li><a href="galerie.html">Galerie</a> - Collection d'images de la série</li>
+                    <li><a href="contact.html">Contact</a> - Envoyez-moi un message</li>
+                    <li><a href="a-propos.html">À propos</a> - En savoir plus sur ce projet</li>
+                </ul>
+            </section>
+
+            <!-- Citation emblématique -->
+            <blockquote>
+                <p><strong>"Shum Shum Shlippedy Ouahh !"</strong></p>
+                <cite>- Rick Sanchez</cite>
+            </blockquote>
+        </article>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 - Fanpage non officielle créée par <strong>Matthias Piet</strong></p>
+            <p class="small-muted">Projet réalisé dans le cadre d'un TP HTML/CSS</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript pour interactions -->
+    <script src="script.js"></script>
+</body>
+
+</html>

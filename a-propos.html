@@ -1,0 +1,207 @@
+<!--
+  Projet : Fanpage Rick & Morty - Portfolio Matthias Piet
+  Auteur : Matthias Piet
+  Date : Novembre 2025
+  Fichier : a-propos.html
+  Description : Page à propos présentant le projet et son créateur
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="À propos du projet Rick & Morty Universe et de son créateur Matthias Piet">
+    <meta name="keywords" content="Matthias Piet, projet web, HTML, CSS, Rick et Morty, portfolio">
+    <meta name="author" content="Matthias Piet">
+    <title>Rick & Morty - À propos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- En-tête du site -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">À propos</h1>
+
+            <!-- Sélecteur de langue -->
+            <div class="language-switcher">
+                <a href="cv-fr.html" class="lang-btn active" title="Français">
+                    <span class="flag">🇫🇷</span>
+                </a>
+                <a href="cv-en.html" class="lang-btn" title="English">
+                    <span class="flag">🇬🇧</span>
+                </a>
+            </div>
+
+            <!-- Bouton menu mobile -->
+            <button id="nav-toggle" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu de navigation">
+                ☰
+            </button>
+
+            <!-- Navigation -->
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="cv-fr.html">CV</a></li>
+                    <li><a href="personnages.html">Personnages</a></li>
+                    <li><a href="episodes.html">Épisodes</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="a-propos.html" class="active">À propos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <article class="card">
+            <!-- À propos du projet -->
+            <section class="section">
+                <h2>À propos du projet</h2>
+                <p>
+                    <strong>Rick & Morty Universe</strong> est un site web créé dans le cadre d'un projet 
+                    académique de développement web. L'objectif était de concevoir un site complet en 
+                    <strong>HTML</strong>, <strong>CSS</strong> et <strong>JavaScript</strong>, tout en 
+                    respectant les standards du W3C et les bonnes pratiques de développement web.
+                </p>
+                <p>
+                    Ce projet combine ma passion pour la série animée <em>Rick & Morty</em> avec mes 
+                    compétences en développement web. Le site présente les personnages, les meilleurs 
+                    épisodes, une galerie d'images, ainsi que mon CV personnel.
+                </p>
+            </section>
+
+            <!-- Technologies utilisées -->
+            <section class="section">
+                <h2>Technologies utilisées</h2>
+                <ul class="tech-list">
+                    <li>
+                        <strong>HTML5</strong> - Structure sémantique et accessible du contenu
+                    </li>
+                    <li>
+                        <strong>CSS3</strong> - Mise en forme responsive avec Flexbox et Grid
+                    </li>
+                    <li>
+                        <strong>JavaScript</strong> - Interactivité (menu mobile, galerie lightbox, validation formulaire)
+                    </li>
+                    <li>
+                        <strong>Standards W3C</strong> - Validation et conformité du code
+                    </li>
+                    <li>
+                        <strong>Design Responsive</strong> - Adaptation mobile, tablette et desktop
+                    </li>
+                    <li>
+                        <strong>Accessibilité</strong> - Attributs ARIA et navigation au clavier
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Fonctionnalités -->
+            <section class="section">
+                <h2>Fonctionnalités principales</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <h3>🌐 Multilingue</h3>
+                        <p>Sélecteur de langue avec drapeaux français et anglais pour le CV</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>📱 Responsive</h3>
+                        <p>Interface adaptée aux smartphones, tablettes et ordinateurs</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>🖼️ Galerie interactive</h3>
+                        <p>Vignettes cliquables avec système lightbox pour agrandir les images</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>✉️ Formulaire de contact</h3>
+                        <p>Validation côté client avec messages d'erreur personnalisés</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>🎨 Design moderne</h3>
+                        <p>Interface sombre inspirée de l'univers spatial de la série</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>♿ Accessible</h3>
+                        <p>Navigation au clavier, attributs ARIA, contraste optimisé</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- À propos de moi -->
+            <section class="section">
+                <h2>À propos de moi</h2>
+                <p>
+                    Je m'appelle <strong>Matthias Piet</strong>, étudiant en <strong>BTS Cybersécurité</strong> 
+                    à Providence. Passionné par l'informatique, la sécurité des systèmes et le développement web, 
+                    je cherche constamment à apprendre et à perfectionner mes compétences.
+                </p>
+                <p>
+                    Au-delà de mes études, je suis musicien (trompettiste), sportif (basketball, Ultimate), 
+                    et grand amateur de séries animées comme Rick & Morty. J'aime créer du contenu en ligne 
+                    et explorer les nouvelles technologies.
+                </p>
+                <p>
+                    Ce projet m'a permis de mettre en pratique mes connaissances en HTML, CSS et JavaScript, 
+                    tout en créant quelque chose qui me passionne.
+                </p>
+                <div class="about-cta">
+                    <a href="cv-fr.html" class="btn">Découvrir mon CV</a>
+                    <a href="contact.html" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </section>
+
+            <!-- Objectifs pédagogiques -->
+            <section class="section">
+                <h2>Objectifs pédagogiques atteints</h2>
+                <ul class="objectives-list">
+                    <li>✅ Création d'un site de minimum 8 pages interconnectées</li>
+                    <li>✅ Structure HTML sémantique et validation W3C</li>
+                    <li>✅ CSS responsive sans utilisation de frameworks</li>
+                    <li>✅ JavaScript pour interactions (menu, formulaire, galerie)</li>
+                    <li>✅ Présentation du CV en français et en anglais</li>
+                    <li>✅ Système de changement de langue avec drapeaux</li>
+                    <li>✅ Formulaire de contact avec validation</li>
+                    <li>✅ Galerie d'images avec vignettes et lightbox</li>
+                    <li>✅ Commentaires et documentation du code</li>
+                    <li>✅ Hébergement sur plateforme gratuite</li>
+                    <li>✅ Versionnement avec Git et commits réguliers</li>
+                </ul>
+            </section>
+
+            <!-- Remerciements -->
+            <section class="section">
+                <h2>Remerciements</h2>
+                <p>
+                    Merci à <strong>Justin Roiland</strong> et <strong>Dan Harmon</strong> pour avoir créé 
+                    l'univers incroyable de Rick & Morty qui m'a inspiré pour ce projet.
+                </p>
+                <p>
+                    Merci également à mes professeurs pour leur accompagnement et leurs conseils tout au 
+                    long de la réalisation de ce projet web.
+                </p>
+            </section>
+
+            <!-- Citation -->
+            <blockquote>
+                <p><strong>"Your boos mean nothing, I've seen what makes you cheer."</strong></p>
+                <cite>- Rick Sanchez</cite>
+            </blockquote>
+        </article>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 - Fanpage non officielle créée par <strong>Matthias Piet</strong></p>
+            <p class="small-muted">Projet réalisé dans le cadre d'un TP HTML/CSS - BTS Cybersécurité Providence</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
