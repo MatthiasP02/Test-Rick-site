@@ -14,8 +14,8 @@ Site web fanpage dédié à la série **Rick & Morty**, créé dans le cadre d'u
 **Date :** Novembre 2025  
 
 🔗 **Liens du projet :**
-- Site web : [À compléter après hébergement]
-- GitHub : [À compléter avec votre repo]
+- Site web : https://matthiasp02.github.io/Test-Rick-site/
+- GitHub : https://github.com/MatthiasP02/Test-Rick-site
 
 ---
 
@@ -38,7 +38,7 @@ Réaliser un site web complet respectant les critères suivants :
 ```
 rick-morty-universe/
 │
-├── index.html              # Page d'accueil
+├── index.html             # Page d'accueil
 ├── cv-fr.html             # CV en français
 ├── cv-en.html             # CV en anglais
 ├── personnages.html       # Présentation des personnages
@@ -122,7 +122,7 @@ rick-morty-universe/
 
 1. **Cloner le repository**
 ```bash
-git clone [URL_DE_VOTRE_REPO]
+git clone https://github.com/MatthiasP02/Test-Rick-site
 cd rick-morty-universe
 ```
 
@@ -137,17 +137,11 @@ cd rick-morty-universe
 
 ### Déploiement
 
-#### Sur AlwaysData (recommandé)
-1. Créer un compte sur [AlwaysData](https://www.alwaysdata.com/)
-2. Se connecter via FTP
-3. Uploader tous les fichiers dans le dossier `www/`
-4. Accéder au site via l'URL fournie
-
 #### Sur GitHub Pages
 1. Pousser le code sur GitHub
 2. Aller dans Settings > Pages
 3. Sélectionner la branche `main`
-4. Le site sera accessible à `https://username.github.io/repo-name`
+4. Le site sera accessible à `https://matthiasp02.github.io/Test-Rick-site/`
 
 ---
 
@@ -243,46 +237,15 @@ https://jigsaw.w3.org/css-validator/
 
 ### Hébergement
 - [ ] Site publié sur AlwaysData
-- [ ] URL fonctionnelle
-- [ ] Tous les liens testés
+- [x] URL fonctionnelle
+- [x] Tous les liens testés
 
 ---
 
-## 🐛 Problèmes connus et solutions
-
-### Images de placeholder
-**Problème :** Le site utilise actuellement des images de placeholder.  
-**Solution :** Remplacer par de vraies images dans le dossier `images/`.
+## 🐛 Problèmes connus
 
 ### Formulaire fictif
-**Problème :** Le formulaire ne s'envoie pas réellement.  
-**Solution :** Intégrer un service backend (PHP, Formspree, EmailJS) pour l'envoi réel.
-
-### Encodage des caractères
-**Problème :** Caractères spéciaux mal affichés.  
-**Solution :** Vérifier que tous les fichiers sont encodés en UTF-8.
-
----
-
-## 🔮 Améliorations futures
-
-### À court terme
-- [ ] Ajouter de vraies images Rick & Morty
-- [ ] Intégrer un système d'envoi d'email réel
-- [ ] Ajouter une page "Théories" ou "Fan Art"
-- [ ] Implémenter un mode clair/sombre
-
-### À moyen terme
-- [ ] Connexion à l'API Rick & Morty
-- [ ] Système de recherche de personnages
-- [ ] Section blog ou actualités
-- [ ] Animations avancées au scroll
-
-### À long terme
-- [ ] Espace membre avec connexion
-- [ ] Commentaires et interactions communautaires
-- [ ] Quiz Rick & Morty interactif
-- [ ] Partage sur réseaux sociaux
+**Problème :** Le formulaire ne s'envoie pas réellement.
 
 ---
 
@@ -311,7 +274,6 @@ https://jigsaw.w3.org/css-validator/
 
 - 📧 Email : matthiaspiet@outlook.com
 - 📱 Téléphone : +33 7 82 99 11 07
-- 📍 Localisation : Tergnier, France
 - 🎓 Formation : BTS Cybersécurité - Providence
 
 ---
